@@ -1,0 +1,103 @@
+(base) tdird@tdird-LC-F4572:~$ conda list cuda
+# packages in environment at /home/tdird/anaconda3:
+#
+# Name                    Version                   Build  Channel
+
+(base) tdird@tdird-LC-F4572:~$ cuda
+
+Command 'cuda' not found, did you mean:
+
+  command 'crda' from deb crda
+  command 'cura' from deb cura
+
+Try: sudo apt install <deb name>
+
+(base) tdird@tdird-LC-F4572:~$ nvcc --version
+
+Command 'nvcc' not found, but can be installed with:
+
+sudo apt install nvidia-cuda-toolkit
+
+(base) tdird@tdird-LC-F4572:~$ ls
+anaconda3                     merlin
+anaconda_install.txt          MerlinFluidSim.slxc
+boost_1_67_0                  microsoft-edge_startup.txt
+Desktop                       Music
+Documents                     Pictures
+Downloads                     Public
+examples.desktop              PycharmProjects
+Failure_Prediction_Model.txt  python_dds_wrapper
+git_commands.txt              python_dds_wrapper.txt
+gym_install.txt               slprj
+gym-powerplant_install.txt    snap
+MATLAB                        Templates
+matlab_install.txt            tetanus
+matlab_startup.txt            Videos
+(base) tdird@tdird-LC-F4572:~$ cd ..
+(base) tdird@tdird-LC-F4572:/home$ ls
+tdird
+(base) tdird@tdird-LC-F4572:/home$ cd ..
+(base) tdird@tdird-LC-F4572:/$ ls
+bin    dev   initrd.img      lib64       mnt   root  snap  tmp  vmlinuz
+boot   etc   initrd.img.old  lost+found  opt   run   srv   usr  vmlinuz.old
+cdrom  home  lib             media       proc  sbin  sys   var
+(base) tdird@tdird-LC-F4572:/$ cd usr
+(base) tdird@tdird-LC-F4572:/usr$ ls
+bin  games  include  lib  libexec  local  sbin  share  src
+(base) tdird@tdird-LC-F4572:/usr$ cd local
+(base) tdird@tdird-LC-F4572:/usr/local$ ls
+bin  etc  games  include  lib  man  sbin  share  src
+(base) tdird@tdird-LC-F4572:/usr/local$ cd ~
+(base) tdird@tdird-LC-F4572:~$ conda install pytorch torchvision torchaudio cpuonly -c pytorch
+Collecting package metadata (current_repodata.json): done
+Solving environment: done
+
+## Package Plan ##
+
+  environment location: /home/tdird/anaconda3
+
+  added / updated specs:
+    - cpuonly
+    - pytorch
+    - torchaudio
+    - torchvision
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    cpuonly-1.0                |                0           2 KB  pytorch
+    libuv-1.40.0               |       h7b6447c_0         736 KB
+    ninja-1.10.1               |   py38hfd86e86_0         1.4 MB
+    pytorch-1.7.0              |      py3.8_cpu_0        59.5 MB  pytorch
+    torchaudio-0.7.0           |             py38         9.9 MB  pytorch
+    torchvision-0.8.1          |         py38_cpu        17.2 MB  pytorch
+    ------------------------------------------------------------
+                                           Total:        88.8 MB
+
+The following NEW packages will be INSTALLED:
+
+  cpuonly            pytorch/noarch::cpuonly-1.0-0
+  libuv              pkgs/main/linux-64::libuv-1.40.0-h7b6447c_0
+  ninja              pkgs/main/linux-64::ninja-1.10.1-py38hfd86e86_0
+  pytorch            pytorch/linux-64::pytorch-1.7.0-py3.8_cpu_0
+  torchaudio         pytorch/linux-64::torchaudio-0.7.0-py38
+  torchvision        pytorch/linux-64::torchvision-0.8.1-py38_cpu
+
+
+Proceed ([y]/n)? y
+
+
+Downloading and Extracting Packages
+torchvision-0.8.1    | 17.2 MB   | ##################################### | 100% 
+ninja-1.10.1         | 1.4 MB    | ##################################### | 100% 
+pytorch-1.7.0        | 59.5 MB   | ##################################### | 100% 
+torchaudio-0.7.0     | 9.9 MB    | ##################################### | 100% 
+cpuonly-1.0          | 2 KB      | ##################################### | 100% 
+libuv-1.40.0         | 736 KB    | ##################################### | 100% 
+Preparing transaction: done
+Verifying transaction: done
+Executing transaction: done
+(base) tdird@tdird-LC-F4572:~$ 
+
